@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Pulse Agency</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+        header {
+            background-color: #003366;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+        .hero {
+            background-image: url('https://via.placeholder.com/1200x400');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+        }
+        .cta-button {
+            background-color: #FF7F32;
+            color: white;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .services {
+            display: flex;
+            justify-content: space-around;
+            padding: 50px 20px;
+            text-align: center;
+        }
+        .service-card {
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            width: 30%;
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: #003366;
+        }
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            position: absolute;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Creative Pulse Agency</h1>
+    </header>
+
+    <section class="hero">
+        <h2>Enhancing Brands with Innovation and Digital Strategy</h2>
+        <a href="#services" class="cta-button">See Our Services</a>
+    </section>
+
+    <section id="services" class="services">
+        <div class="service-card">
+            <h3>Branding</h3>
+            <p>Logo design, brand identity, and brand strategy to make your brand stand out.</p>
+        </div>
+        <div class="service-card">
+            <h3>Digital Marketing</h3>
+            <p>Social media management, marketing campaigns, and ads to boost your online presence.</p>
+        </div>
+        <div class="service-card">
+            <h3>Creative Production</h3>
+            <p>Product design, packaging, UI/UX, video shoots, and motion graphics for your business needs.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Contact us at: info@creativepulse.com | Call us at: 123-456-7890</p>
+    </footer>
+
+</body>
+</html>

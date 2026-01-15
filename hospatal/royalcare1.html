@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>General Check-Up - RoyalCare Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .navbar-brand {
+      display: flex;
+      align-items: center; /* Menyelaraskan logo dan teks secara vertikal */
+    }
+
+    .navbar-brand img {
+      width: 60px; /* Menyesuaikan ukuran logo agar terlihat lebih jelas */
+      height: auto; /* Memastikan proporsi logo tetap terjaga */
+      margin-right: 10px; /* Memberikan jarak antara logo dan teks */
+    }
+    </style>
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .hero-about {
+      background: url('https://img.freepik.com/free-photo/team-doctors-walking-row_107420-84770.jpg?t=st=1732281490~exp=1732285090~hmac=f4f3697178e60bcc2559ce1321695c1ff862048559f11bcc82445d52af6de323&w=826') 
+            no-repeat center top;
+      background-size: cover;
+      background-position: center 10%; /* Menyesuaikan titik fokus ke tengah atas */
+      background-size: cover;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    }
+    .hero-about .overlay {
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 50px 0;
+    }
+    .contact-form {
+      background-color: #f8f9fa;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .contact-info h3 {
+      color: #007bff;
+    }
+  </style>
+    <style>
+    /* Tombol dengan hanya border berwarna biru */
+    .custom-search-btn {
+      border: 2px solid #0d6efd; /* Border biru */
+      color: #0d6efd; /* Teks biru */
+      background-color: transparent; /* Latar belakang transparan */
+      transition: background-color 0.3s, color 0.3s; /* Animasi transisi */
+    }
+
+    /* Efek hover: latar belakang dan teks menjadi biru */
+    .custom-search-btn:hover {
+      background-color: #0d6efd; /* Latar belakang biru */
+      color: white; /* Teks putih */
+    }
+  </style>
+</head>
+<script src="search.js"></script>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="blajarlagi.html">
+        <img src="ROYALCARE.JPG" alt="RoyalCare Logo" class="d-inline-block align-text-top">
+        RoyalCare Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" href="blajarlagi.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="royalcare2.html">About Us</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="pediatric.html">Pediatrics</a></li>
+              <li><a class="dropdown-item" href="cardi.html">Cardiology</a></li>
+              <li><a class="dropdown-item" href="call.html">Emergency Care</a></li>
+              <li><a class="dropdown-item" href="#">Pharmacy</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">General Check-Up</a>
+          </li>
+        </ul>
+        <form id="searchForm" class="d-flex" role="search">
+        <input id="searchInput" class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn custom-search-btn" type="button" id="searchButton">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+    <!-- Hero Section -->
+    <div class="hero-about">
+    <div class="overlay text-center">
+      <h1 class="page-title">General check-up</h1>
+        <p class="lead">Comprehensive health assessments to ensure your well-being. Early detection saves lives, and we are here to help.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Services Information -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">What’s Included in General Check-Up</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <ul>
+          <li>Blood pressure monitoring</li>
+          <br>
+          <li>Complete blood test</li>
+          <br>
+          <li>Cholesterol and glucose levels check</li>
+          <br>
+          <li>Heart health evaluation (ECG)</li>
+          <br>
+          <li>Eye and hearing tests</li>
+          <br>
+          <li>Doctor's consultation</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <img src="check.jpg" alt="Check-Up" class="img-fluid rounded">
+      </div>
+    </div>
+  </div>
+
+  <!-- Pricing Section -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Packages and Pricing</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-header text-center bg-primary text-white">
+            Basic Package
+          </div>
+          <div class="card-body">
+            <p>Includes general health check-up and basic lab tests.</p>
+            <h4 class="text-center">$99</h4>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-header text-center bg-success text-white">
+            Standard Package
+          </div>
+          <div class="card-body">
+            <p>Includes all basic tests plus cholesterol and heart check-up.</p>
+            <h4 class="text-center">$149</h4>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <div class="card-header text-center bg-danger text-white">
+            Premium Package
+          </div>
+          <div class="card-body">
+            <p>Comprehensive check-up with advanced diagnostic tests.</p>
+            <h4 class="text-center">$199</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FAQ Section -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Frequently Asked Questions</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+            Do I need to fast before my check-up?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne">
+          <div class="accordion-body">
+            Yes, fasting for 8-12 hours is recommended for accurate blood test results.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTwo">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+            How long does the check-up take?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo">
+          <div class="accordion-body">
+            It typically takes about 1-2 hours, depending on the tests required.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p>&copy; 2024 RoyalCare Hospital. All Rights Reserved.</p>
+    <p>Contact us: <a href="mailto:info@royalcarehospital.com" class="text-white">info@royalcarehospital.com</a> | Phone: +1 234 567 890</p>
+  </footer>
+</body>
+</html>

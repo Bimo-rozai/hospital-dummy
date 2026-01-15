@@ -1,0 +1,113 @@
+<html lang="en">
+<head>
+    <title>Data Diri</title>
+    <style>
+        /* Reset margin dan padding untuk konsistensi */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Body styling untuk background dan font */
+        body {
+            font-family: 'Helvetica', sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* Memastikan footer berada di bagian bawah */
+            background-image: url('kertas.jpg');
+        }
+
+        /* Header styling */
+        .header {
+            background: linear-gradient(135deg, #1F3B82, #5A7BFF);
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .header h1 {
+            margin: 0;
+        }
+
+        /* Kontainer gambar */
+        .image-container {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .image-container img {
+            width: 400px; /* Ukuran gambar 400px */
+            height: 400px; /* Ukuran gambar 400px */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Data container */
+        .data-container {
+            text-align: center;
+            padding: 20px;
+            flex: 1; /* Mengizinkan konten untuk mengisi ruang yang tersedia */
+        }
+
+        .data-container h2 {
+            font-size: 24px;
+            color: #333;
+        }
+
+        /* Tombol Kembali */
+        #link-kembali {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff4c4c; /* Warna merah untuk tombol */
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        #link-kembali:hover {
+            background-color: #c0392b; /* Warna merah tua saat hover */
+        }
+
+        /* Footer styling */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <h1>KONTAK</h1>
+    </div>
+
+    <!-- Gambar -->
+    <div class="image-container">
+        <img src="kamen.jpg" alt="Image">
+    </div>
+
+    <!-- Data Diri -->
+    <div class="data-container">
+        <h2>
+            NAMA: BIMO ROZAI<br>
+            UMUR: 16 TAHUN<br>
+            ASAL: JAKARTA<br>
+            <br>
+        </h2>
+        <a id="link-kembali" href="Gunpla0.html">KEMBALI</a>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 GUNDAM COMMUNITY</p>
+    </footer>
+</body>
+</html>

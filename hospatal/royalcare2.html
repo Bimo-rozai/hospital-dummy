@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - RoyalCare Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .navbar-brand {
+      display: flex;
+      align-items: center; /* Menyelaraskan logo dan teks secara vertikal */
+    }
+
+    .navbar-brand img {
+      width: 60px; /* Menyesuaikan ukuran logo agar terlihat lebih jelas */
+      height: auto; /* Memastikan proporsi logo tetap terjaga */
+      margin-right: 10px; /* Memberikan jarak antara logo dan teks */
+    }
+    </style>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .hero-about {
+      background: url('https://img.freepik.com/free-photo/team-doctors-walking-row_107420-84770.jpg?t=st=1732281490~exp=1732285090~hmac=f4f3697178e60bcc2559ce1321695c1ff862048559f11bcc82445d52af6de323&w=826') 
+            no-repeat center top;
+      background-size: cover;
+      background-position: center 10%; /* Menyesuaikan titik fokus ke tengah atas */
+      background-size: cover;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    }
+    .hero-about .overlay {
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 50px 0;
+    }
+    .contact-form {
+      background-color: #f8f9fa;
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .contact-info h3 {
+      color: #007bff;
+    }
+  </style>
+    <style>
+    /* Tombol dengan hanya border berwarna biru */
+    .custom-search-btn {
+      border: 2px solid #0d6efd; /* Border biru */
+      color: #0d6efd; /* Teks biru */
+      background-color: transparent; /* Latar belakang transparan */
+      transition: background-color 0.3s, color 0.3s; /* Animasi transisi */
+    }
+
+    /* Efek hover: latar belakang dan teks menjadi biru */
+    .custom-search-btn:hover {
+      background-color: #0d6efd; /* Latar belakang biru */
+      color: white; /* Teks putih */
+    }
+  </style>
+</head>
+<script src="search.js"></script>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="blajarlagi.html">
+        <img src="ROYALCARE.JPG" alt="RoyalCare Logo">
+        RoyalCare Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="blajarlagi.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" aria-current="page" href="#">About Us</a></li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Services
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="royalcare1.html">General Check-Up</a></li>
+              <li><a class="dropdown-item" href="pediatric.html">Pediatrics</a></li>
+              <li><a class="dropdown-item" href="cardi.html">Cardiology</a></li>
+              <li><a class="dropdown-item" href="call.html">Emergency Care</a></li>
+              <li><a class="dropdown-item" href="#">Pharmacy</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="royalkontak.html">Contact</a></li>
+        </ul>
+        <form id="searchForm" class="d-flex" role="search">
+        <input id="searchInput" class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn custom-search-btn" type="button" id="searchButton">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+    <div class="hero-about">
+    <div class="overlay text-center">
+      <h1 class="page-title">About us</h1>
+      <p class="lead">Discover our mission, values, and commitment to exceptional healthcare.</p>
+    </div>
+  </div>
+
+  <!-- About Us Section -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Who We Are</h2>
+    <div class="row align-items-center">
+      <div class="col-md-6">
+        <img src="ospatal.jpg" alt="About Us Image" class="img-fluid rounded shadow" width="500" height="300">
+      </div>
+      <div class="col-md-6">
+        <h3>Welcome to RoyalCare Hospital</h3>
+        <p>At RoyalCare Hospital, we are committed to providing world-class healthcare services to our community. With state-of-the-art facilities and a dedicated team of professionals, we aim to deliver compassionate care and advanced medical treatments tailored to each patient's needs.</p>
+        <p>Our mission is to enhance lives by ensuring the highest standards of medical excellence, innovation, and accessibility. Whether it's preventive care, diagnostics, or specialized treatments, your health and well-being are our top priority.</p>
+        <a class="btn btn-primary btn-lg" href="royalkontak.html" role="button">Contact Us</a>
+      </div>
+    </div>
+  </div>
+    <br>
+
+  <!-- Core Values -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">Our Core Values</h2>
+    <div class="row text-center">
+      <div class="col-md-4">
+        <h4>Compassion</h4>
+        <p>We treat every patient with respect, kindness, and empathy.</p>
+      </div>
+        <br>
+      <div class="col-md-4">
+        <h4>Innovation</h4>
+        <p>We embrace the latest medical technologies to provide advanced treatments.</p>
+      </div>
+        <br>
+      <div class="col-md-4">
+        <h4>Excellence</h4>
+        <p>We strive for the highest standards in healthcare delivery and outcomes.</p>
+          <br>
+      </div>
+    </div>
+  </div>
+
+  <!-- Testimonials Section -->
+  <div class="container my-5">
+    <h2 class="text-center mb-4">What Our Patients Say</h2>
+    <div id="testimonialsCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <blockquote class="blockquote text-center">
+            <p>"The staff at RoyalCare Hospital are amazing. They made me feel safe and cared for during my treatment."</p>
+            <footer class="blockquote-footer">John Doe</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote text-center">
+            <p>"Thanks to the expert care I received, I’m now back on my feet and feeling better than ever."</p>
+            <footer class="blockquote-footer">Jane Smith</footer>
+          </blockquote>
+        </div>
+        <div class="carousel-item">
+          <blockquote class="blockquote text-center">
+            <p>"A big thank you to RoyalCare Hospital for their outstanding service and attention to detail."</p>
+            <footer class="blockquote-footer">Michael Johnson</footer>
+          </blockquote>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p>&copy; 2024 RoyalCare Hospital. All Rights Reserved.</p>
+    <p>Contact us: <a href="mailto:info@royalcarehospital.com" class="text-white">info@royalcarehospital.com</a> | Phone: +1 234 567 890</p>
+  </footer>
+</body>
+</html>

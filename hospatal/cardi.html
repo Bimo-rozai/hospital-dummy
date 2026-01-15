@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Cardiology - RoyalCare Hospital</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    .hero-about {
+      background: url('https://img.freepik.com/free-photo/young-male-psysician-with-patient-measuring-blood-pressure_1303-17877.jpg?t=st=1732288058~exp=1732291658~hmac=f1b04ff43428a017b6e0eaf09e6584ffa9ddd3ca70ee532de9d916944c1751a6&w=826') 
+            no-repeat center top;
+      background-size: cover;
+      background-position: center 20%; /* Menyesuaikan titik fokus ke tengah atas */
+      background-size: cover;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+    }
+    .hero-about .overlay {
+      background-color: rgba(0, 0, 0, 0.5);
+      padding: 50px 0;
+    }
+    .content-section {
+      padding: 40px 20px;
+    }
+  </style>
+   <style>
+    /* Tombol dengan hanya border berwarna biru */
+    .custom-search-btn {
+      border: 2px solid #0d6efd; /* Border biru */
+      color: #0d6efd; /* Teks biru */
+      background-color: transparent; /* Latar belakang transparan */
+      transition: background-color 0.3s, color 0.3s; /* Animasi transisi */
+    }
+
+    /* Efek hover: latar belakang dan teks menjadi biru */
+    .custom-search-btn:hover {
+      background-color: #0d6efd; /* Latar belakang biru */
+      color: white; /* Teks putih */
+    }
+  </style>
+</head>
+<script src="search.js"></script>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="ROYALCARE.JPG" alt="RoyalCare Logo" width="60"> RoyalCare Hospital
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="blajarlagi.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="royalcare2.html">About Us</a></li>
+           <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Services</a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="royalcare1.html">General Check-Up</a></li>              
+              <li><a class="dropdown-item" href="pediatric.html">Pediatrics</a></li>
+              <li><a class="dropdown-item" href="call.html">Emergency Care</a></li>
+              <li><a class="dropdown-item" href="#">Pharmacy</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link active" href="#">Cardiology</a></li>
+        </ul>
+        <form id="searchForm" class="d-flex" role="search">
+        <input id="searchInput" class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn custom-search-btn" type="button" id="searchButton">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+    <div class="hero-about">
+    <div class="overlay text-center">
+      <h1>Cardiology</h1>
+    <p>Comprehensive care for your heart health, from diagnosis to treatment.</p>
+  </div>
+</div>
+
+  <!-- Content Section -->
+  <div class="content-section">
+    <div class="container">
+      <h2>About Cardiology</h2>
+      <p><strong>Cardiology</strong> is the branch of medicine that deals with disorders of the heart and blood vessels. Cardiologists are medical professionals trained to diagnose, treat, and prevent cardiovascular diseases, including heart attacks, heart failure, arrhythmias, and high blood pressure.</p>
+      
+      <p>Our Cardiology department offers a full range of services to help diagnose and treat heart conditions. We use the latest technology and medical techniques to provide the best possible care for your heart. Some of the services we provide include:</p>
+      <ul>
+        <li>Comprehensive heart assessments</li>
+        <li>Electrocardiograms (EKG)</li>
+        <li>Cardiac stress testing</li>
+        <li>Heart disease management</li>
+        <li>Cardiac surgery and intervention</li>
+      </ul>
+
+      <p>At RoyalCare Hospital, we understand how important your heart health is. Our cardiology team works together to provide personalized care, helping you maintain optimal heart health and improve your quality of life.</p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p>&copy; 2024 RoyalCare Hospital. All Rights Reserved.</p>
+    <p>Email: <a href="mailto:info@royalcarehospital.com" class="text-white">info@royalcarehospital.com</a> | Phone: +1 234 567 890</p>
+  </footer>
+</body>
+</html>
